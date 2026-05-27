@@ -106,13 +106,25 @@ The network is divided into **four routing domains**, each highlighted in the to
      
 ```
 
-| OSPF Area 1 | EIGRP AS 5 |
-|:-----------:|:----------:|
-| ![OSPF Area 1](screenshots/ospf_area1.png) | ![EIGRP AS 5](screenshots/eigrp.png) |
+### OSPF Area 1
+<p align="center">
+  <img src="screenshots/ospf_area1.png" alt="OSPF Area 1" width="100%" />
+</p>
 
-| OSPF Area 2 | RIP Domain |
-|:-----------:|:----------:|
-| ![OSPF Area 2](screenshots/ospf_area2.png) | ![RIP Domain](screenshots/rip.png) |
+### EIGRP AS 5
+<p align="center">
+  <img src="screenshots/eigrp.png" alt="EIGRP AS 5" width="100%" />
+</p>
+
+### OSPF Area 2
+<p align="center">
+  <img src="screenshots/ospf_area2.png" alt="OSPF Area 2" width="100%" />
+</p>
+
+### RIP Domain
+<p align="center">
+  <img src="screenshots/rip.png" alt="RIP Domain" width="100%" />
+</p>
 
 ---
 
@@ -466,9 +478,15 @@ router eigrp 5
 ```
 </details>
 
-| OSPF Neighbors (Router1) | Routing Table (Router2) |
-|:------------------------:|:-----------------------:|
-| ![OSPF Neighbors](screenshots/ospf_neighbors.png) | ![Router2 Routes](screenshots/router2_routes.png) |
+#### OSPF Neighbor Table — Router1
+<p align="center">
+  <img src="screenshots/ospf_neighbors.png" alt="OSPF Neighbors on Router1" width="100%" />
+</p>
+
+#### Routing Table — Router2
+<p align="center">
+  <img src="screenshots/router2_routes.png" alt="Routing Table on Router2" width="100%" />
+</p>
 
 ### EIGRP 5
 
@@ -535,8 +553,9 @@ router eigrp 5
 ```
 </details>
 
+#### EIGRP Neighbor Table — Router6
 <p align="center">
-  <img src="screenshots/eigrp_neighbors.png" alt="EIGRP Neighbors on Router6" />
+  <img src="screenshots/eigrp_neighbors.png" alt="EIGRP Neighbors on Router6" width="100%" />
 </p>
 
 ### OSPF Area 2
@@ -598,8 +617,9 @@ router rip
 All run `router rip`  `version 2`  `no auto-summary`.
 </details>
 
+#### RIP Routes — Router17
 <p align="center">
-  <img src="screenshots/rip_routes.png" alt="RIP Routes on Router17" />
+  <img src="screenshots/rip_routes.png" alt="RIP Routes on Router17" width="100%" />
 </p>
 
 ---
@@ -617,8 +637,9 @@ All run `router rip`  `version 2`  `no auto-summary`.
 
 > **EIGRP Metric:** Bandwidth (1500), Delay (100), Reliability (255), Load (1), MTU (1500)
 
+#### Redistribution Proof — Router10
 <p align="center">
-  <img src="screenshots/redistribution_routes.png" alt="Redistribution Routes on Router10" />
+  <img src="screenshots/redistribution_routes.png" alt="Redistribution Routes on Router10" width="100%" />
 </p>
 
 ---
@@ -663,9 +684,15 @@ All run `router rip`  `version 2`  `no auto-summary`.
 | Router17 | Fa0/0 | J |
 | Router16 | Fa0/0 | K |
 
-| DHCP Pools (Server1) | DHCP Assignment (Laptop) |
-|:--------------------:|:------------------------:|
-| ![DHCP Pools](screenshots/dhcp_pools.png) | ![DHCP Assignment](screenshots/dhcp_assignment.png) |
+#### DHCP Pool List — Server1
+<p align="center">
+  <img src="screenshots/dhcp_pools.png" alt="DHCP Pools on Server1" width="100%" />
+</p>
+
+#### DHCP IP Assignment — Laptop
+<p align="center">
+  <img src="screenshots/dhcp_assignment.png" alt="DHCP Assignment on Laptop" width="100%" />
+</p>
 
 ---
 
@@ -697,13 +724,30 @@ All run `router rip`  `version 2`  `no auto-summary`.
 |-------|-------|
 | Incoming/Outgoing Mail Server | 32.14.0.2 |
 
-| DNS Records | Email Service |
-|:-----------:|:-------------:|
-| ![DNS Records](screenshots/dns_records.png) | ![Email Service](screenshots/email_service.png) |
+#### DNS Records — Server0
+<p align="center">
+  <img src="screenshots/dns_records.png" alt="DNS Records on Server0" width="100%" />
+</p>
 
-| Email Send | Email Receive | Web Access |
-|:----------:|:-------------:|:----------:|
-| ![Email Send](screenshots/email_send.png) | ![Email Receive](screenshots/email_receive.png) | ![Web Access](screenshots/web_access.png) |
+#### Email Service & User List — Server0
+<p align="center">
+  <img src="screenshots/email_service.png" alt="Email Service on Server0" width="100%" />
+</p>
+
+#### Email Send Success
+<p align="center">
+  <img src="screenshots/email_send.png" alt="Email Send Success" width="100%" />
+</p>
+
+#### Email Received — Laptop0
+<p align="center">
+  <img src="screenshots/email_receive.png" alt="Email Received on Laptop0" width="100%" />
+</p>
+
+#### Web Browser — www.project.com
+<p align="center">
+  <img src="screenshots/web_access.png" alt="Web Access" width="100%" />
+</p>
 
 ---
 
@@ -776,13 +820,30 @@ interface FastEthernet0/0
  ip access-group 101 in
 ```
 
-| ACL on Router4 | ACL on Router7 |
-|:--------------:|:--------------:|
-| ![ACL Router4](screenshots/acl_router4.png) | ![ACL Router7](screenshots/acl_router7.png) |
+#### ACL Rules — Router4
+<p align="center">
+  <img src="screenshots/acl_router4.png" alt="ACL on Router4" width="100%" />
+</p>
 
-| Blocked Host (Fail) | Allowed Host (Pass) | Network D Blocked (Fail) |
-|:-------------------:|:-------------------:|:------------------------:|
-| ![ACL Block Host](screenshots/acl_block_host.png) | ![ACL Allow Host](screenshots/acl_allow_host.png) | ![ACL Block Net D](screenshots/acl_block_netd.png) |
+#### ACL Rules — Router7
+<p align="center">
+  <img src="screenshots/acl_router7.png" alt="ACL on Router7" width="100%" />
+</p>
+
+#### Ping FAIL — Blocked Host (32.2.0.10 → Server0)
+<p align="center">
+  <img src="screenshots/acl_block_host.png" alt="ACL Block Host" width="100%" />
+</p>
+
+#### Ping SUCCESS — Allowed Host (Net A → Server0)
+<p align="center">
+  <img src="screenshots/acl_allow_host.png" alt="ACL Allow Host" width="100%" />
+</p>
+
+#### Ping FAIL — Network D → Server0
+<p align="center">
+  <img src="screenshots/acl_block_netd.png" alt="ACL Block Network D" width="100%" />
+</p>
 
 ---
 
@@ -819,17 +880,35 @@ interface FastEthernet0/0
 | DHCP | Any PC  IP Config  DHCP |  Gets IP |
 | NAT | `show ip nat translations` on Router17 |  Static entry |
 
-| Cross-Domain Ping | Routes on Router2 |
-|:-----------------:|:------------------:|
-| ![Cross-Domain Ping](screenshots/ping_cross_domain.png) | ![Routes Router2](screenshots/routes_router2.png) |
+#### Cross-Domain Ping (Net A → Net J)
+<p align="center">
+  <img src="screenshots/ping_cross_domain.png" alt="Cross-Domain Ping" width="100%" />
+</p>
 
-| Routes on Router18 | DHCP Verification |
-|:-------------------:|:-----------------:|
-| ![Routes Router18](screenshots/routes_router18.png) | |
+#### Routing Table — Router2
+<p align="center">
+  <img src="screenshots/routes_router2.png" alt="Routes on Router2" width="100%" />
+</p>
 
-| DHCP - Laptop0 | DHCP - Laptop3 | DHCP - PC7 |
-|:--------------:|:--------------:|:----------:|
-| ![DHCP Laptop0](screenshots/dhcp_verification_Laptop0.png) | ![DHCP Laptop3](screenshots/dhcp_verification_Laptop3.png) | ![DHCP PC7](screenshots/dhcp_verification_PC7.png) |
+#### Routing Table — Router18
+<p align="center">
+  <img src="screenshots/routes_router18.png" alt="Routes on Router18" width="100%" />
+</p>
+
+#### DHCP Verification — Laptop0
+<p align="center">
+  <img src="screenshots/dhcp_verification_Laptop0.png" alt="DHCP Verification Laptop0" width="100%" />
+</p>
+
+#### DHCP Verification — Laptop3
+<p align="center">
+  <img src="screenshots/dhcp_verification_Laptop3.png" alt="DHCP Verification Laptop3" width="100%" />
+</p>
+
+#### DHCP Verification — PC7
+<p align="center">
+  <img src="screenshots/dhcp_verification_PC7.png" alt="DHCP Verification PC7" width="100%" />
+</p>
 
 ---
 
